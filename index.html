@@ -1,13 +1,25 @@
 <!DOCTYPE html>
 <html lang="en">
-
-<head>
+  <head>
     <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js"></script>
     <title>German Flashcards</title>
-</head>
+  </head>
 
-<body>
-    <div id="flashcard-container"></div>
-</body>
-
+  <body>
+    <main>
+      <h1>German Flashards</h1>
+      <h2>Instructions</h2>
+      <p>Enter the English answer for each German vocabulary word. if you are correct, the card disappears. If you are incorrect or skip, the card is reinserted to the end of your deck. Your data is store in your local storage so you can come back to it later.</p>
+      <div id="card-container">
+        <p>Enter answer:</p>
+        <input type="text" id="answer" name="answer">
+        <button>enter</button>
+        <button>skip</button>
+      </div>
+    </main>
+    
+  </body>
 </html>
